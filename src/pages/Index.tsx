@@ -1,16 +1,48 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import { useEffect, useState } from "react";
+import PasswordGate from "@/components/PasswordGate";
+import FloatingPetals from "@/components/FloatingPetals";
+import MusicToggle from "@/components/MusicToggle";
+import MessageSection from "@/components/sections/MessageSection";
+import MemorySection from "@/components/sections/MemorySection";
+import AdmireSection from "@/components/sections/AdmireSection";
+import CloudsSection from "@/components/sections/CloudsSection";
+import FutureSection from "@/components/sections/FutureSection";
 
-// IMPORTANT: Fully REPLACE this with your own code
-const PlaceholderIndex = () => {
-  // PLACEHOLDER: Replace this entire return statement with the user's app.
-  // The inline background color is intentionally not part of the design system.
+const Index = () => {
+  const [unlocked, setUnlocked] = useState(false);
+
+  useEffect(() => {
+    document.title = unlocked ? "A garden, just for you 🌸" : "Something gentle awaits 🌸";
+    const meta = document.querySelector('meta[name="description"]');
+    const desc = "A soft, comforting little garden of memories, kind words, and reminders — made just for you.";
+    if (meta) meta.setAttribute("content", desc);
+    else {
+      const m = document.createElement("meta");
+      m.name = "description"; m.content = desc;
+      document.head.appendChild(m);
+    }
+  }, [unlocked]);
+
+  if (!unlocked) {
+    return (
+      <main>
+        <FloatingPetals count={10} />
+        <PasswordGate onUnlock={() => setUnlocked(true)} />
+      </main>
+    );
+  }
+
   return (
-    <div className="flex min-h-screen items-center justify-center" style={{ backgroundColor: '#fcfbf8' }}>
-      <img data-lovable-blank-page-placeholder="REMOVE_THIS" src="/placeholder.svg" alt="Your app will live here!" />
-    </div>
+    <main className="relative animate-fade-up">
+      <FloatingPetals count={16} />
+      <MusicToggle />
+      <MessageSection />
+      <MemorySection />
+      <AdmireSection />
+      <CloudsSection />
+      <FutureSection />
+    </main>
   );
 };
-
-const Index = PlaceholderIndex;
 
 export default Index;

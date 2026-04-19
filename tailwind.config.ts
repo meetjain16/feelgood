@@ -47,6 +47,12 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        rose: "hsl(var(--rose))",
+        peach: "hsl(var(--peach))",
+        lavender: "hsl(var(--lavender))",
+        mint: "hsl(var(--mint))",
+        butter: "hsl(var(--butter))",
+        "sky-soft": "hsl(var(--sky-soft))",
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",
