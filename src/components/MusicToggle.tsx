@@ -4,13 +4,14 @@ import { Button } from "@/components/ui/button";
 
 const MusicToggle = () => {
   const audioRef = useRef<HTMLAudioElement | null>(null);
-  const [playing, setPlaying] = useState(false);
+  const [playing, setPlaying] = useState(true);
 
   useEffect(() => {
     const audio = new Audio("https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3?filename=relaxing-mountains-rivers-streams-running-water-18178.mp3");
     audio.loop = true;
     audio.volume = 0.35;
     audioRef.current = audio;
+    audio.play().catch(() => {});
     return () => { audio.pause(); };
   }, []);
 

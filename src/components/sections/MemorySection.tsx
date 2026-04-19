@@ -1,21 +1,24 @@
-import m1 from "@/assets/memory1.jpg";
-import m2 from "@/assets/memory2.jpg";
-import m3 from "@/assets/memory3.jpg";
+
+import m1 from "@/assets/WhatsApp Image 2026-04-20 at 4.09.07 AM (1).jpeg"
+import m3 from "@/assets/WhatsApp Image 2026-04-20 at 4.09.07 AM (2).jpeg"
+// import m3 from "@/assets/WhatsApp Image 2026-04-20 at 4.09.07 AM (3).jpeg"
+import m2 from "@/assets/WhatsApp Image 2026-04-20 at 4.09.07 AM.jpeg"
+// import m2 from "@/assets/m5.jpeg"
 
 const memories = [
-  { src: m1, caption: "the sunny days we made together", note: "every laugh still echoes" },
-  { src: m2, caption: "quiet mornings, warm cups", note: "you make ordinary things magical" },
-  { src: m3, caption: "stars that watched over us", note: "the universe is softer with you in it" },
+  { src: m1, caption: "wahh bahut achi lagti ho 👌", note: "ati sundar" },
+  { src: m2, caption: "kya gazab ka glow hai 🤌", note: "red suits you" },
+  { src: m3, caption: "nazar na lag jaaye 🤞🧿", note: "crazzyyyyy" },
 ];
 
 const MemorySection = () => {
   return (
-    <section className="relative min-h-screen px-6 py-24 bg-gradient-meadow">
-      <div className="max-w-6xl mx-auto">
+    <section className="relative min-h-screen px-6 py-20 bg-gradient-meadow">
+      <div className="max-w-5xl mx-auto">
         <header className="text-center mb-16">
           <p className="font-script text-3xl text-primary mb-2">memory lane</p>
           <h2 className="font-display text-4xl md:text-5xl text-foreground/90 text-balance">
-            little moments I keep close
+            everything we should do is for this smile of yours
           </h2>
         </header>
 

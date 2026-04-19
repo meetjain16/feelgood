@@ -23,7 +23,7 @@ const FutureSection = () => {
   };
 
   return (
-    <section className="relative min-h-screen px-6 py-24 flex items-center bg-gradient-petals">
+    <section className="relative min-h-screen px-6 py-12 flex items-center bg-gradient-petals">
       <div className="max-w-3xl mx-auto text-center">
         <p className="font-script text-3xl text-primary-foreground/90 mb-2">about what's ahead</p>
         <h2 className="font-display text-4xl md:text-6xl text-primary-foreground mb-8 text-balance leading-tight">
@@ -31,7 +31,7 @@ const FutureSection = () => {
         </h2>
         <p className="font-body text-lg md:text-xl text-primary-foreground/90 max-w-2xl mx-auto mb-12 leading-relaxed">
           You're going to laugh again. You're going to wake up one morning and feel light. There are
-          mornings, songs, hugs, and tiny ordinary joys waiting for you — I promise. 💌
+          mornings, songs, hugs, and tiny ordinary joys waiting for you - I promise. 💌
         </p>
 
         <div className="bg-card/80 backdrop-blur-xl rounded-3xl p-8 md:p-10 shadow-petal border border-primary-foreground/30 mb-8">
@@ -50,7 +50,7 @@ const FutureSection = () => {
         </Button>
 
         <p className="mt-16 font-script text-2xl text-primary-foreground/95">
-          with all my love, always 💗
+          with all my care, always 💗
         </p>
       </div>
     </section>

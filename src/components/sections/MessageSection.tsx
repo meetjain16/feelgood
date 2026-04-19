@@ -2,10 +2,10 @@ import { useEffect, useState } from "react";
 
 const lines = [
   "Hi, beautiful soul.",
-  "I made this little place just for you —",
+  "I made this little place just for you -",
   "because the world feels heavy sometimes,",
   "and you deserve a corner full of softness.",
-  "Take a deep breath. You are so loved. 🌷",
+  "Take a deeppppp breath. You are so loved. 🌷",
 ];
 
 const MessageSection = () => {

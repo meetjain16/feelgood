@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Soft pastel design system — comforting, floral, warm */
+/* Soft pastel design system - comforting, floral, warm */
 
 @layer base {
   :root {
